@@ -1,0 +1,15 @@
+{
+  "name": "zahori",
+  "description": "Plugins da Zahori: tecnologia acessível, feita por quem usa leitor de tela.",
+  "owner": {
+    "name": "Zahori",
+    "url": "https://github.com/zaorion"
+  },
+  "plugins": [
+    {
+      "name": "olhar-zahori",
+      "source": "./",
+      "description": "Gestão de redes sociais, sites e apps com acessibilidade em primeiro lugar."
+    }
+  ]
+}
