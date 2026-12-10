@@ -12,7 +12,7 @@ O endereço, o repositório e a forma de publicar estão no arquivo da marca. Na
 2. **Editar** os arquivos com HTML semântico e as cores da marca.
    - Nada de script ou estilo inline se houver CSP (Content-Security-Policy); mova para arquivos.
    - Ao adicionar um domínio externo (como o VLibras), atualize a CSP.
-3. **Acessibilidade antes de publicar,** com a skill `revisar-acessibilidade`. No mínimo:
+3. **Acessibilidade antes de publicar,** com a skill `accessibility-scan`. No mínimo:
    - toda imagem com `alt` (ou `alt=""` e `aria-hidden` se for decorativa), e ícone ao lado de texto igual escondido do leitor;
    - todo campo com `<label>`; botões e links com texto claro;
    - títulos em ordem (h1, h2, h3) e marcos (header, nav, main, footer);

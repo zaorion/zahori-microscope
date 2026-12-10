@@ -1,13 +1,13 @@
 {
-  "name": "olhar-zahori",
-  "version": "1.1.0",
-  "description": "Gestão de redes sociais, sites e apps com acessibilidade em primeiro lugar: texto alternativo, legendas, dublagem, nada piscando, linguagem simples, WCAG 2.2 e ABNT NBR 17225. Inclui uma vigia que audita, pesquisa leis e boas práticas e registra o que aprende.",
+  "name": "zahori-four-pillars",
+  "version": "2.0.0",
+  "description": "Zahori Four Pillars: acessibilidade (WCAG 2.2, leis do Brasil, dos EUA e da UE, e a experiência de uma pessoa cega que usa NVDA), gestão de redes e tráfego pago, sites e design, e segurança, num só pacote. Inclui a mesma lupa de acessibilidade do Zahori Sunglasses.",
   "author": {
     "name": "Zahori",
     "url": "https://github.com/zaorion"
   },
-  "homepage": "https://github.com/zaorion/olhar-zahori",
-  "repository": "https://github.com/zaorion/olhar-zahori",
+  "homepage": "https://github.com/zaorion/zahori-four-pillars",
+  "repository": "https://github.com/zaorion/zahori-four-pillars",
   "license": "CC-BY-4.0",
   "keywords": [
     "acessibilidade",
@@ -15,10 +15,12 @@
     "a11y",
     "redes-sociais",
     "social-media",
+    "trafego-pago",
+    "web",
+    "seguranca",
+    "security",
     "wcag",
     "nvda",
-    "leitor-de-tela",
-    "libras",
-    "marketing"
+    "four-pillars"
   ]
 }

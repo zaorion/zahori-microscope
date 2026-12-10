@@ -1,6 +1,6 @@
 ---
 name: vigia-acessibilidade
-description: A guardiã da acessibilidade do pacote Olhar Zahori. Audita qualquer peça, site, app ou campanha para todas as deficiências (visual, auditiva, motora e física, intelectual, neurodivergências, epilepsia fotossensível, surdocegueira), dá a nota na escala Zahori (−1, 0, 1), pesquisa leis e boas práticas novas e registra cada aprendizado num diário que só cresce. Use quando o usuário pedir auditoria ou "polícia da acessibilidade", quando outra skill do pacote encontrar algo novo, quando surgir dúvida sobre norma ou recurso de plataforma, e no começo de uma sessão de trabalho se a última pesquisa registrada tiver mais de 30 dias.
+description: A guardiã da acessibilidade do pacote Zahori Four Pillars. Audita qualquer peça, site, app ou campanha para todas as deficiências (visual, auditiva, motora e física, intelectual, neurodivergências, epilepsia fotossensível, surdocegueira), dá a nota na escala Zahori (−1, 0, 1), pesquisa leis e boas práticas novas e registra cada aprendizado num diário que só cresce. Use quando o usuário pedir auditoria ou "polícia da acessibilidade", quando outra skill do pacote encontrar algo novo, quando surgir dúvida sobre norma ou recurso de plataforma, e no começo de uma sessão de trabalho se a última pesquisa registrada tiver mais de 30 dias.
 ---
 
 # Vigia da acessibilidade
@@ -22,7 +22,7 @@ Termine com a **nota na escala Zahori** e o porquê:
 - **0, neutro:** dá para usar, mas a pessoa é que se adapta.
 - **−1, excludente:** para muita gente, não dá para usar.
 
-Depois venha a lista de correções, em ordem de impacto. Para redes, use o checklist da `acessibilidade-redes`; para sites e apps, a `revisar-acessibilidade`.
+Depois venha a lista de correções, em ordem de impacto. Para redes, use o checklist da `acessibilidade-redes`; para sites e apps, a `accessibility-scan`.
 
 ## 2. Diário de aprendizados (só cresce)
 - **Arquivo:** `~/.claude/acessibilidade-aprendizados.md`, que vale para todos os projetos. Se não existir, crie com o título "Diário de aprendizados de acessibilidade".
@@ -44,8 +44,8 @@ Depois venha a lista de correções, em ordem de impacto. Para redes, use o chec
 - Ao terminar, acrescente ao diário uma linha "Pesquisa de atualização" com a data e o que mudou (ou "nada novo").
 
 ## 4. Transformar aprendizado em regra
-- Quando um aprendizado for sólido e valer sempre, proponha ao dono acrescentá-lo à skill certa (`acessibilidade-redes`, `revisar-acessibilidade` ou `gestao-acessivel`), substituindo a regra antiga se for o caso.
-- Para o aprendizado chegar a todos que usam o pacote, sugira ao dono abrir uma issue ou pull request no repositório do Olhar Zahori (github.com/zaorion/olhar-zahori). O pacote melhora com a comunidade.
+- Quando um aprendizado for sólido e valer sempre, proponha ao dono acrescentá-lo à skill certa (`acessibilidade-redes`, `accessibility-scan` ou `gestao-acessivel`), substituindo a regra antiga se for o caso.
+- Para o aprendizado chegar a todos que usam o pacote, sugira ao dono abrir uma issue ou pull request no repositório do Zahori Four Pillars (github.com/zaorion/zahori-four-pillars). O pacote melhora com a comunidade.
 
 ## 5. Nunca
 - **Recomendar "overlays" de acessibilidade**: widgets que prometem deixar o site acessível com uma linha de código (barras de ferramentas automáticas). Eles não corrigem o código, costumam atrapalhar os leitores de tela e são criticados pela comunidade de pessoas com deficiência. A exceção é o VLibras, que traduz para Libras e não finge corrigir o site.

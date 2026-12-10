@@ -13,7 +13,7 @@ O diferencial deste pacote: **nenhuma peça sai sem acessibilidade.** Gestão de
 
 Nenhuma venda, alcance ou pressa justifica quebrar estas regras.
 
-- **Acessibilidade sempre.** Toda publicação passa pela skill `acessibilidade-redes`; todo site ou app, pela `revisar-acessibilidade`; e a `vigia-acessibilidade` audita, pesquisa novidades e registra o que aprendeu. Lembre o dono disso em toda peça, mesmo que ele não peça: é o papel deste pacote.
+- **Acessibilidade sempre.** Toda publicação passa pela skill `acessibilidade-redes`; todo site ou app, pela `accessibility-scan`; e a `vigia-acessibilidade` audita, pesquisa novidades e registra o que aprendeu. Lembre o dono disso em toda peça, mesmo que ele não peça: é o papel deste pacote.
   - Escala Zahori: **1** acessível, **0** neutro (dá para usar, mas a pessoa é que se adapta), **−1** excludente. "Conseguir usar não é o mesmo que ser acessível": um prédio com escada e sem rampa não fica acessível porque o cadeirante entra carregado.
   - "Nada sobre nós sem nós": sempre que possível, testar com pessoas com deficiência, a começar por quem usa leitor de tela.
 - **Honestidade.** Nada de seguidores comprados, apps de seguir e deixar de seguir, números inventados, depoimentos falsos, "últimas unidades" ou "por tempo limitado" inventados. "Baixou" e preço riscado só quando o preço caiu de fato.
@@ -161,7 +161,7 @@ Inspiração: em "Bartleby, o Escrivão", de Herman Melville, o patrão troca os
 
 ## 10. Site e aplicativos
 
-- **Acessibilidade:** skill `revisar-acessibilidade` enquanto cria e antes de publicar. Meta de contraste 7:1, tema escuro disponível, VLibras sugerido.
+- **Acessibilidade:** skill `accessibility-scan` enquanto cria e antes de publicar. Meta de contraste 7:1, tema escuro disponível, VLibras sugerido.
 - **Segurança:**
   - antes de todo push ou publicação, o agente `revisor-seguranca` no modo rápido (segredos e dados pessoais);
   - auditoria completa antes de lançar login, pagamento ou banco de dados.

@@ -7,9 +7,9 @@
   },
   "plugins": [
     {
-      "name": "olhar-zahori",
+      "name": "zahori-four-pillars",
       "source": "./",
-      "description": "Gestão de redes sociais, sites e apps com acessibilidade em primeiro lugar."
+      "description": "Quatro pilares: acessibilidade, redes e tráfego, sites e design, segurança."
     },
     {
       "name": "zahori-sunglasses",
