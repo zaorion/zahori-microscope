@@ -1,6 +1,12 @@
 # Olhar Zahori
 
-Plugin do Claude Code para gerenciar redes sociais, lojas, sites e aplicativos **com a acessibilidade em primeiro lugar**.
+Plugin do Claude Code para gerenciar redes sociais, lojas, sites e aplicativos **com a acessibilidade em primeiro lugar**. É um pacote com três pilares:
+
+1. **Acessibilidade:** leis, normas técnicas, boas práticas e, sobretudo, a experiência real de uma pessoa cega que usa o NVDA.
+2. **Gestão de redes e tráfego pago:** posts, reels, stories, anúncios, atendimento, preços e lojas.
+3. **Sites e aplicativos:** desenvolvimento, estética e análise de segurança.
+
+Quer só o pilar da acessibilidade, uma lupa que varre o site e cita leis do Brasil, dos EUA e da Europa? Use o [Zahori Sunglasses](https://github.com/zaorion/zahori-sunglasses).
 
 Já existem muitos gerenciadores de redes, de tráfego pago e de criação de sites. Quase nenhum fala de acessibilidade. O Olhar Zahori faz a gestão completa e, em toda peça, cobra o que deixa o conteúdo usável por todo mundo: pessoas cegas e com baixa visão, surdas, com deficiência motora ou intelectual, neurodivergentes (TDAH, autismo, dislexia) e pessoas com epilepsia fotossensível.
 

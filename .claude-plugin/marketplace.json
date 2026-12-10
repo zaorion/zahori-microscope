@@ -10,6 +10,14 @@
       "name": "olhar-zahori",
       "source": "./",
       "description": "Gestão de redes sociais, sites e apps com acessibilidade em primeiro lugar."
+    },
+    {
+      "name": "zahori-sunglasses",
+      "source": {
+        "source": "github",
+        "repo": "zaorion/zahori-sunglasses"
+      },
+      "description": "Accessibility Check by Zahori: só o pilar da acessibilidade, com leis do Brasil, dos EUA e da UE."
     }
   ]
 }

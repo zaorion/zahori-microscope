@@ -9,10 +9,21 @@ Use para dizer de onde vem cada regra. Quando citar ao usuário, prefira o núme
 - **ABNT NBR 17060:2022:** acessibilidade de aplicativos em dispositivos móveis. Use para apps Android.
 - **eMAG 3.1** (Modelo de Acessibilidade em Governo Eletrônico): obrigatório para sites do governo; é uma boa referência em português, mas é mais antigo que a WCAG 2.2.
 
-## Padrões e leis internacionais
+## Padrões e leis internacionais (situação em 12/2026; confira antes de citar datas)
 
-- **European Accessibility Act (Diretiva UE 2019/882):** em vigor desde 28/06/2025 para comércio eletrônico e serviços digitais vendidos na União Europeia; usa a EN 301 549 (baseada na WCAG).
-- **ADA** (Estados Unidos): a Justiça aplica aos sites; a referência técnica é a WCAG 2.1/2.2 AA.
+- **Estados Unidos:**
+  - ADA Título III (comércio): os tribunais aplicam aos sites, com a WCAG 2.1/2.2 AA como referência.
+  - ADA Título II (governos estaduais e locais): exige a WCAG 2.1 AA. Os prazos foram adiados em 1 ano por uma regra provisória publicada no Federal Register em 20/04/2026.
+  - Section 508: órgãos federais, com a WCAG 2.0 AA.
+- **União Europeia:**
+  - European Accessibility Act (Diretiva 2019/882): em vigor desde 28/06/2025 para comércio eletrônico e serviços ao consumidor. Microempresas de serviços estão isentas.
+  - Diretiva 2016/2102: setor público, com declaração de acessibilidade e canal de retorno.
+  - Norma EN 301 549: o capítulo 9 corresponde à WCAG (9.1.1.1 = WCAG 1.1.1). A V3.2.1, baseada na WCAG 2.1, é a citada no Jornal Oficial. A V4.1.1 (setembro de 2026, baseada na WCAG 2.2) só vale como presunção de conformidade depois de citada.
+- **Três casos:**
+  - site de fora: começar pela lei de lá;
+  - site do Brasil: LBI, NBR 17225, Libras e VLibras;
+  - sempre: a regra mais protetora das três regiões, marcada como boa prática quando não for obrigatória.
+- **Detalhes completos:** no plugin Zahori Sunglasses, arquivo `skills/accessibility-scan/references/laws-and-standards.md`. Ao mudar uma lei aqui, mude lá também.
 
 - **WCAG 2.2** (W3C, outubro de 2023). Níveis A, AA e AAA. O mínimo de mercado e o exigido na prática é o **AA**; a meta da casa é chegar ao AAA onde der (contraste, alvos de toque).
 - **WAI-ARIA 1.2** e o **ARIA Authoring Practices Guide (APG)**: como fazer abas, diálogos, acordeões, menus e outros componentes funcionarem com leitor de tela e teclado.

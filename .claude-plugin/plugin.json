@@ -1,10 +1,24 @@
 {
   "name": "olhar-zahori",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Gestão de redes sociais, sites e apps com acessibilidade em primeiro lugar: texto alternativo, legendas, dublagem, nada piscando, linguagem simples, WCAG 2.2 e ABNT NBR 17225. Inclui uma vigia que audita, pesquisa leis e boas práticas e registra o que aprende.",
-  "author": { "name": "Zahori", "url": "https://github.com/zaorion" },
+  "author": {
+    "name": "Zahori",
+    "url": "https://github.com/zaorion"
+  },
   "homepage": "https://github.com/zaorion/olhar-zahori",
   "repository": "https://github.com/zaorion/olhar-zahori",
   "license": "CC-BY-4.0",
-  "keywords": ["acessibilidade", "accessibility", "a11y", "redes-sociais", "social-media", "wcag", "nvda", "leitor-de-tela", "libras", "marketing"]
+  "keywords": [
+    "acessibilidade",
+    "accessibility",
+    "a11y",
+    "redes-sociais",
+    "social-media",
+    "wcag",
+    "nvda",
+    "leitor-de-tela",
+    "libras",
+    "marketing"
+  ]
 }
