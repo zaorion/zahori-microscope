@@ -1,13 +1,13 @@
 {
-  "name": "zahori-four-pillars",
-  "version": "2.0.0",
-  "description": "Zahori Four Pillars: acessibilidade (WCAG 2.2, leis do Brasil, dos EUA e da UE, e a experiência de uma pessoa cega que usa NVDA), gestão de redes e tráfego pago, sites e design, e segurança, num só pacote. Inclui a mesma lupa de acessibilidade do Zahori Sunglasses.",
+  "name": "zahori-microscope",
+  "version": "3.0.0",
+  "description": "Zahori Microscope: examina tudo nos detalhes, com quatro pilares: acessibilidade (WCAG 2.2, leis do Brasil, dos EUA e da UE, e a experiência de uma pessoa cega que usa NVDA), redes sociais e tráfego pago, sites e design, e segurança. Inclui a mesma lupa de acessibilidade do Zahori Sunglasses.",
   "author": {
     "name": "Zahori",
     "url": "https://github.com/zaorion"
   },
-  "homepage": "https://github.com/zaorion/zahori-four-pillars",
-  "repository": "https://github.com/zaorion/zahori-four-pillars",
+  "homepage": "https://github.com/zaorion/zahori-microscope",
+  "repository": "https://github.com/zaorion/zahori-microscope",
   "license": "CC-BY-4.0",
   "keywords": [
     "acessibilidade",
@@ -21,6 +21,6 @@
     "security",
     "wcag",
     "nvda",
-    "four-pillars"
+    "microscope"
   ]
 }

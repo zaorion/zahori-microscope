@@ -1,6 +1,6 @@
 ---
 name: configurar-marca
-description: Cria ou revisa o arquivo da marca (identidade, paleta, fontes, público, contas, regras e pendências) que as outras skills do pacote Zahori Four Pillars leem, aplicando teoria e semiótica das cores, harmonia e contraste acessível. Use quando o projeto ainda não tiver arquivo da marca, quando o usuário quiser criar ou mudar cores, logo, fontes ou identidade visual, ou ao começar a gerenciar uma marca nova.
+description: Cria ou revisa o arquivo da marca (identidade, paleta, fontes, público, contas, regras e pendências) que as outras skills do pacote Zahori Microscope leem, aplicando teoria e semiótica das cores, harmonia e contraste acessível. Use quando o projeto ainda não tiver arquivo da marca, quando o usuário quiser criar ou mudar cores, logo, fontes ou identidade visual, ou ao começar a gerenciar uma marca nova.
 ---
 
 # Configurar a marca

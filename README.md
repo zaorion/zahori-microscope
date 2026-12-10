@@ -1,6 +1,6 @@
-# Zahori Four Pillars
+# Zahori Microscope
 
-Plugin do Claude Code para gerenciar uma marca inteira (redes sociais, tráfego pago, loja, site e segurança) **com a acessibilidade em primeiro lugar**. São quatro pilares num só pacote:
+Plugin do Claude Code que examina tudo como um microscópio: não importa se você coloca embaixo da lente um post, um site, uma paleta de cores ou um formulário de login, ele enxerga os detalhes. Serve para gerenciar uma marca inteira (redes sociais, tráfego pago, loja, site e segurança) **com a acessibilidade em primeiro lugar**. São quatro pilares num só pacote:
 
 1. **Acessibilidade:** leis e normas (WCAG 2.2, Brasil, EUA e União Europeia), boas práticas e, sobretudo, a experiência real de uma pessoa cega que usa o NVDA. É a mesma lupa do [Zahori Sunglasses](https://github.com/zaorion/zahori-sunglasses), mais o checklist de acessibilidade para redes sociais e uma vigia que aprende sozinha.
 2. **Redes sociais e tráfego pago:** posts, carrosséis, reels, stories, anúncios, atendimento, preços e lojas.
@@ -31,8 +31,8 @@ Já existem muitos gerenciadores de redes, de tráfego e de criação de sites. 
 No Claude Code:
 
 ```
-/plugin marketplace add zaorion/zahori-four-pillars
-/plugin install zahori-four-pillars@zahori
+/plugin marketplace add zaorion/zahori-microscope
+/plugin install zahori-microscope@zahori
 ```
 
 Depois, peça: "configure a minha marca". Para atualizar: `/plugin marketplace update zahori`. O mesmo marketplace oferece o Zahori Sunglasses, se você quiser só a acessibilidade.
@@ -63,17 +63,17 @@ Achou uma barreira que o pacote não cobre, um recurso novo de plataforma ou uma
 ## Licença e crédito
 [Creative Commons Atribuição 4.0 (CC BY 4.0)](LICENSE). Você pode usar, adaptar e até usar comercialmente, desde que dê o crédito:
 
-> Baseado no Zahori Four Pillars, de Zahori (github.com/zaorion/zahori-four-pillars), CC BY 4.0.
+> Baseado no Zahori Microscope, de Zahori (github.com/zaorion/zahori-microscope), CC BY 4.0.
 
 Consultoria de acessibilidade, sites e apps acessíveis: Zahori, em [github.com/zaorion](https://github.com/zaorion). Este pacote traz orientação técnica, não aconselhamento jurídico.
 
 ---
 
 ## English summary
-Zahori Four Pillars is a Claude Code plugin that runs a whole brand with accessibility first. Its four pillars:
+Zahori Microscope is a Claude Code plugin that examines everything like a microscope and runs a whole brand with accessibility first. Its four pillars:
 - **Accessibility:** WCAG 2.2, Brazilian, US and EU law, and the lived experience of a blind NVDA user.
 - **Social media and paid ads.**
 - **Websites and design.**
 - **Security.**
 
-Its accessibility pillar is the same scan as [Zahori Sunglasses](https://github.com/zaorion/zahori-sunglasses), which is also offered alone. Most skills are written in Brazilian Portuguese; `accessibility-scan` is in English. Install with `/plugin marketplace add zaorion/zahori-four-pillars`, then `/plugin install zahori-four-pillars@zahori`. License: CC BY 4.0.
+Its accessibility pillar is the same scan as [Zahori Sunglasses](https://github.com/zaorion/zahori-sunglasses), which is also offered alone. Most skills are written in Brazilian Portuguese; `accessibility-scan` is in English. Install with `/plugin marketplace add zaorion/zahori-microscope`, then `/plugin install zahori-microscope@zahori`. License: CC BY 4.0.

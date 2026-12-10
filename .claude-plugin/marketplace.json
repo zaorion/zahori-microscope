@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "zahori-four-pillars",
+      "name": "zahori-microscope",
       "source": "./",
       "description": "Quatro pilares: acessibilidade, redes e tráfego, sites e design, segurança."
     },

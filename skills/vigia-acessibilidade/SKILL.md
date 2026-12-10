@@ -1,6 +1,6 @@
 ---
 name: vigia-acessibilidade
-description: A guardiã da acessibilidade do pacote Zahori Four Pillars. Audita qualquer peça, site, app ou campanha para todas as deficiências (visual, auditiva, motora e física, intelectual, neurodivergências, epilepsia fotossensível, surdocegueira), dá a nota na escala Zahori (−1, 0, 1), pesquisa leis e boas práticas novas e registra cada aprendizado num diário que só cresce. Use quando o usuário pedir auditoria ou "polícia da acessibilidade", quando outra skill do pacote encontrar algo novo, quando surgir dúvida sobre norma ou recurso de plataforma, e no começo de uma sessão de trabalho se a última pesquisa registrada tiver mais de 30 dias.
+description: A guardiã da acessibilidade do pacote Zahori Microscope. Audita qualquer peça, site, app ou campanha para todas as deficiências (visual, auditiva, motora e física, intelectual, neurodivergências, epilepsia fotossensível, surdocegueira), dá a nota na escala Zahori (−1, 0, 1), pesquisa leis e boas práticas novas e registra cada aprendizado num diário que só cresce. Use quando o usuário pedir auditoria ou "polícia da acessibilidade", quando outra skill do pacote encontrar algo novo, quando surgir dúvida sobre norma ou recurso de plataforma, e no começo de uma sessão de trabalho se a última pesquisa registrada tiver mais de 30 dias.
 ---
 
 # Vigia da acessibilidade
@@ -45,7 +45,7 @@ Depois venha a lista de correções, em ordem de impacto. Para redes, use o chec
 
 ## 4. Transformar aprendizado em regra
 - Quando um aprendizado for sólido e valer sempre, proponha ao dono acrescentá-lo à skill certa (`acessibilidade-redes`, `accessibility-scan` ou `gestao-acessivel`), substituindo a regra antiga se for o caso.
-- Para o aprendizado chegar a todos que usam o pacote, sugira ao dono abrir uma issue ou pull request no repositório do Zahori Four Pillars (github.com/zaorion/zahori-four-pillars). O pacote melhora com a comunidade.
+- Para o aprendizado chegar a todos que usam o pacote, sugira ao dono abrir uma issue ou pull request no repositório do Zahori Microscope (github.com/zaorion/zahori-microscope). O pacote melhora com a comunidade.
 
 ## 5. Nunca
 - **Recomendar "overlays" de acessibilidade**: widgets que prometem deixar o site acessível com uma linha de código (barras de ferramentas automáticas). Eles não corrigem o código, costumam atrapalhar os leitores de tela e são criticados pela comunidade de pessoas com deficiência. A exceção é o VLibras, que traduz para Libras e não finge corrigir o site.

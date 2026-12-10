@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 3.0.0 (2026-12-09)
+- Novo nome: **Zahori Microscope** (antes Zahori Four Pillars e Olhar Zahori). Os quatro pilares continuam os mesmos.
+- Para instalar: `/plugin marketplace add zaorion/zahori-microscope` e `/plugin install zahori-microscope@zahori`. Os endereços antigos redirecionam para o novo.
+
 ## 2.0.0 (2026-12-09)
 - Novo nome: **Zahori Four Pillars** (antes Olhar Zahori). São quatro pilares: acessibilidade, redes e tráfego, sites e design, e segurança.
 - O pilar de acessibilidade passa a usar a skill `accessibility-scan`, idêntica à do Zahori Sunglasses. Ela substitui a `revisar-acessibilidade`, cujo conteúdo foi incorporado: checklist, experiência com NVDA e leis do Brasil, dos EUA e da UE.

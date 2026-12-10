@@ -1,6 +1,6 @@
 ---
 name: ronda-da-equipe
-description: Supervisor de Equipes do pacote Zahori Four Pillars (abaixo da IA coordenadora e do dono). Faz a ronda nos setores (Inteligência, Estúdio, Redação, Balcão, Tráfego, Bastidores), confere se cada ferramenta está escalada para o que faz de melhor (método Bartleby), quem está sobrecarregado, quem falhou ou mudou depois de uma atualização, e se tudo respeita o Comitê de Cultura (acessibilidade, honestidade, privacidade, ok do dono). Use quando o usuário pedir ronda, supervisão da equipe, relatório dos setores ou "convocar" um setor, e uma vez por semana.
+description: Supervisor de Equipes do pacote Zahori Microscope (abaixo da IA coordenadora e do dono). Faz a ronda nos setores (Inteligência, Estúdio, Redação, Balcão, Tráfego, Bastidores), confere se cada ferramenta está escalada para o que faz de melhor (método Bartleby), quem está sobrecarregado, quem falhou ou mudou depois de uma atualização, e se tudo respeita o Comitê de Cultura (acessibilidade, honestidade, privacidade, ok do dono). Use quando o usuário pedir ronda, supervisão da equipe, relatório dos setores ou "convocar" um setor, e uma vez por semana.
 ---
 
 # Ronda da equipe (Supervisor de Equipes)

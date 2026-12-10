@@ -1,6 +1,6 @@
 # Marca: [nome]
 
-Arquivo da marca lido pelas skills do Zahori Four Pillars. Só fatos verdadeiros; o que não se sabe fica como "[a definir]". Não guarde senhas aqui. Dados pessoais, só os que já são públicos.
+Arquivo da marca lido pelas skills do Zahori Microscope. Só fatos verdadeiros; o que não se sabe fica como "[a definir]". Não guarde senhas aqui. Dados pessoais, só os que já são públicos.
 
 ## Quem é
 - **O que vende ou faz:** [a definir]
