@@ -65,7 +65,7 @@ Achou uma barreira que o pacote não cobre, um recurso novo de plataforma ou uma
 
 > Baseado no Zahori Microscope, de Zahori (github.com/zaorion/zahori-microscope), CC BY 4.0.
 
-Consultoria de acessibilidade, sites e apps acessíveis: Zahori, em [github.com/zaorion](https://github.com/zaorion). Este pacote traz orientação técnica, não aconselhamento jurídico.
+Consultoria de acessibilidade, sites e apps acessíveis: Zahori, em [zahori.com.br](https://zahori.com.br). Contato: contato@zahori.com.br. Este pacote traz orientação técnica, não aconselhamento jurídico.
 
 ---
 
